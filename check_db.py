@@ -2,6 +2,8 @@
 from src.qdrant_client import get_standalone_qdrant_client
 from src.config import QDRANT_COLLECTION_NAME
 
+import utils.transport
+import utils.session
 def check_database():
     client = get_standalone_qdrant_client()
     
